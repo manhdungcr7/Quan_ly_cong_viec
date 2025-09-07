@@ -1,0 +1,31 @@
+/* Minimal FullCalendar styling (custom handcrafted subset for layout) */
+.fc { box-sizing: border-box; } 
+.fc *, .fc *::before, .fc *::after { box-sizing: inherit; }
+.fc { font-family: system-ui,-apple-system,Segoe UI,Roboto,sans-serif; font-size:14px; }
+.fc .fc-button { border:1px solid #d4dbe5; background:#fff; padding:4px 10px; border-radius:6px; cursor:pointer; font-weight:600; color:#334155; transition:.2s; }
+.fc .fc-button:hover { background:#f1f5f9; }
+.fc .fc-button-primary { background:linear-gradient(135deg,#2563eb,#3b82f6); border-color:#1d4ed8; color:#fff; }
+.fc .fc-button-primary:hover { filter:brightness(.95); }
+.fc .fc-toolbar { display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin-bottom:12px; }
+.fc .fc-toolbar-title { font-size:1.1rem; font-weight:700; color:#0f172a; }
+.fc .fc-view-harness { background:#fff; border:1px solid #e2e8f0; border-radius:12px; overflow:hidden; box-shadow:0 4px 12px rgba(0,0,0,.04); }
+/* Day headers */
+.fc .fc-col-header { background:#f8fafc; }
+.fc .fc-col-header-cell { padding:6px 4px; font-weight:600; color:#475569; border:1px solid #e2e8f0; background:#f1f5f9; }
+/* Grid */
+.fc .fc-daygrid-day { border:1px solid #e2e8f0; }
+.fc .fc-daygrid-day-top { display:flex; justify-content:space-between; padding:4px 6px; font-size:12px; }
+.fc .fc-day-today { background:#eff6ff; }
+/* Events */
+.fc .fc-daygrid-event { background:#3b82f6; color:#fff; border-radius:6px; padding:2px 4px; margin:2px 4px 0; font-size:12px; font-weight:500; border:none; }
+.fc .teaching-event { background:linear-gradient(135deg,#2563eb,#3b82f6); }
+.fc .work-event { background:linear-gradient(135deg,#059669,#10b981); }
+/* TimeGrid */
+.fc .fc-timegrid-slot { height:40px; }
+.fc .fc-timegrid-axis, .fc .fc-timegrid-slot { border:1px solid #e2e8f0; }
+.fc .fc-timegrid-event { border:none; padding:4px 6px; font-size:12px; }
+/* Scrollbars */
+.fc-scroller-liquid-absolute { scrollbar-width:thin; }
+.fc-scroller-liquid-absolute::-webkit-scrollbar { width:8px; }
+.fc-scroller-liquid-absolute::-webkit-scrollbar-thumb { background:#cbd5e1; border-radius:4px; }
+.fc-scroller-liquid-absolute::-webkit-scrollbar-thumb:hover { background:#94a3b8; }

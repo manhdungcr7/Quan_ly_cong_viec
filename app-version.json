@@ -1,0 +1,5 @@
+{
+  "version": "2025-08-24.1",
+  "updated": "2025-08-24T00:00:00Z",
+  "notes": "Embedded combined schedule bundle with deterministic versioning and mount guards."
+}

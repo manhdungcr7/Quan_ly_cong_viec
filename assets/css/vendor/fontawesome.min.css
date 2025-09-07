@@ -1,0 +1,33 @@
+/* Local Font Awesome subset (woff2)
+    Provide minimal face so .fas renders with a local font if available.
+*/
+.fas,.far,.fab{font-style:normal; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; font-weight: 900;}
+.fa-bell::before{content:"🔔"}
+.fa-sign-out-alt::before{content:"⇦"}
+.fa-home::before{content:"⌂"}
+.fa-file-text::before{content:"📄"}
+.fa-file-circle-plus::before{content:"📄＋"}
+.fa-calendar::before{content:"📅"}
+.fa-calendar-plus::before{content:"📅＋"}
+.fa-microscope::before{content:"🔬"}
+.fa-laptop::before{content:"💻"}
+.fa-users::before{content:"👥"}
+.fa-diagram-project::before{content:"📈"}
+.fa-file::before{content:"📄"}
+.fa-scale-balanced::before{content:"⚖"}
+.fa-clipboard-check::before{content:"☑"}
+.fa-book-open::before{content:"📖"}
+.fa-plus::before{content:"＋"}
+.fa-chevron-up::before{content:"▴"}
+.fa-box::before{content:"📦"}
+.fa-user-plus::before{content:"👤＋"}
+.fa-check::before{content:"✔"}
+.fa-trash::before{content:"🗑"}
+.fa-search::before{content:"🔎"}
+.fa-file-export::before{content:"⤴"}
+.fa-chevron-down::before{content:"▾"}
+.fa-file-excel::before{content:"📊"}
+.fa-file-pdf::before{content:"📕"}
+.fa-print::before{content:"🖨"}
+.fa-pen::before{content:"✎"}
+.fa-sliders-h::before{content:"☰"}
